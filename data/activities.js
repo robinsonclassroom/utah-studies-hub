@@ -31,7 +31,7 @@ const ACTIVITIES = [
        ["Teaching at Topaz","https://docs.google.com/document/d/1rCzWlEbM-HE6o-ClNeLFHItHh0hPbveFag3PaR6-lbU/edit"]], links:[], pick:"Choose ONE story.",
   alts:[["Fitch story strip","https://docs.google.com/document/d/1mrp791fvIlQ0h59ygV3fZn-wfa8R68tm_3BejWXqcTM/edit","draw"],
         ["Hooper farm life","https://docs.google.com/document/d/1K2dXEZPusnaydbqLCJ17okOUjlgCCM6NPk6mzm-VyQc/edit","draw"],
-        ["Voices from Topaz","https://docs.google.com/document/d/1HsLs7xIDG0cl1Aw10FzreGFvGimlsAIRsp7JZMUOFfw/edit","watch"]],
+        ["Voices from Topaz","https://docs.google.com/document/d/17q4SbIgfO0X_JRQSF1xLrmjurH-D1y7fUMWIP9YxEd4/edit","watch"]],
   required:false},
 {unit:3, std:"3.3", title:"Work, War, Hard Times",
  about:"Trace what changed Utah's economy.",
