@@ -39,8 +39,13 @@ if(kind==="home"){
   main.append(link("unit.html?u="+a.unit,"← Back to Unit "+a.unit), el("h2",a.title));
   if(a.required) main.append(el("span","REQUIRED","badge"));
   main.append(el("p",a.about), el("div","Standard "+a.std,"tag"));
+  if(a.alts) main.append(el("h3","Readings"));
   if(a.pick){const p=el("p"); p.append(el("strong",a.pick)); main.append(p);}
   for (const [label,url] of a.links) main.append(button(label,url));
   for (const [label,url] of a.docs) main.append(button("Make my copy: "+label,forceCopy(url)));
+  if(a.alts){
+    main.append(el("h3","Alternate activities"));
+    for (const [label,url] of a.alts) main.append(button("Make my copy: "+label,forceCopy(url)));
+  }
   main.append(el("p", a.docs.length||a.links.length ? "Share one answer and your evidence with a neighbor. Then turn in your copy on Google Classroom." : "Coming soon."));
 }

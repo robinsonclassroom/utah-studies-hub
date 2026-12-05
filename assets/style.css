@@ -20,3 +20,4 @@ h2{background:var(--g);color:#fff;border-left:10px solid var(--gold);border-radi
 .how li{margin:6px 0}
 nav{display:flex;flex-wrap:wrap;gap:6px;background:#163a2b;padding:8px 20px}nav a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:6px}
 nav a[aria-current]{background:var(--gold);color:#1d211e;font-weight:700}
+.page h3{color:var(--g);border-bottom:3px solid var(--gold);margin:24px 0 8px;font-size:1.05rem}

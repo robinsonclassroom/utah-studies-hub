@@ -3,6 +3,7 @@ title: 3-5 words.   about: one short sentence (shows on hover).
 docs:  ["Button label","normal Google Docs link"]  -> becomes force-copy automatically.
 links: ["Button label","video or website link"]    -> opens normally.
 pick:  optional instruction such as "Choose ONE story."
+alts:  ["Short name (format)","Google Docs link"]  -> alternate activities, shown in their own section.
 required: true turns the card yellow with a REQUIRED label.
 No docs and no links = "Coming soon".
 */
@@ -18,17 +19,29 @@ const ACTIVITIES = [
  about:"See how a national or global event touched one Utah life.",
  docs:[["WWI ambulance driver","https://docs.google.com/document/d/15tDf_qZkcFAKxwAXXNnlNjQSonmkAvBiTdoMRQRyjAs/edit"],
        ["Depression in Hooper","https://docs.google.com/document/d/1ucL20yYq0nhKcwcyCjy7B2RdCmwqf84iblwUmxOyMX0/edit"],
-       ["Teaching at Topaz","https://docs.google.com/document/d/1rCzWlEbM-HE6o-ClNeLFHItHh0hPbveFag3PaR6-lbU/edit"]], links:[], pick:"Choose ONE story.", required:false},
+       ["Teaching at Topaz","https://docs.google.com/document/d/1rCzWlEbM-HE6o-ClNeLFHItHh0hPbveFag3PaR6-lbU/edit"]], links:[], pick:"Choose ONE story.",
+  alts:[["Fitch story strip (draw)","https://docs.google.com/document/d/1mrp791fvIlQ0h59ygV3fZn-wfa8R68tm_3BejWXqcTM/edit"],
+        ["Hooper farm life (draw)","https://docs.google.com/document/d/1K2dXEZPusnaydbqLCJ17okOUjlgCCM6NPk6mzm-VyQc/edit"],
+        ["Voices from Topaz (watch)","https://docs.google.com/document/d/1HsLs7xIDG0cl1Aw10FzreGFvGimlsAIRsp7JZMUOFfw/edit"]],
+  required:false},
 {unit:3, std:"3.3", title:"Work, War, Hard Times",
  about:"Trace what changed Utah's economy.",
  docs:[["Coal miners strike","https://docs.google.com/document/d/1pUQkdfMrH2D2zz-oitxXSmZW-FTozId68NuGEbOPn6c/edit"],
        ["War builds steel","https://docs.google.com/document/d/1CDSLsPjSOTBRiEXdtbL-XXqzT3OXIyPg4E0y8AIiI0E/edit"],
-       ["Depression by numbers","https://docs.google.com/document/d/1LtJ9kJpad6rt6qFhKvMr7giXQ7Zmca9EbHi5MSb9eF0/edit"]], links:[], pick:"Choose ONE story.", required:false},
+       ["Depression by numbers","https://docs.google.com/document/d/1LtJ9kJpad6rt6qFhKvMr7giXQ7Zmca9EbHi5MSb9eF0/edit"]], links:[], pick:"Choose ONE story.",
+  alts:[["Coal strike causes (organizer)","https://docs.google.com/document/d/1erhcPD-_RFcEIhf-TUmYgn3oJMCrVnPg6PZI_2tZ2A8/edit"],
+        ["Why steel here (maps)","https://docs.google.com/document/d/1P8jQavAw7mIzMvgMTeTM19XaHrEA2XC3M_V09uqAW0w/edit"],
+        ["Eccles and hard times (watch)","https://docs.google.com/document/d/1y88bYojaDN7EXlCO-wAmrf4j72_e_cptGwXoPq424J8/edit"]],
+  required:false},
 {unit:3, std:"3.4", title:"Progressive Era Child Labor",
  about:"Explore causes and effects of reform in Utah.",
  docs:[["Children in beet fields","https://docs.google.com/document/d/15MlNqnrNFrYtQowAfy4AgfJWrdCtx0asg6MGYJtuaak/edit"],
        ["Eight hour day","https://docs.google.com/document/d/1O1Gxn4MRGzarE3FFevpsvRyMJmL19vu5J8a-Ar8qnnI/edit"],
-       ["Rank the reforms","https://docs.google.com/document/d/1stGMm7OYYWQqZeNO8dZDzigUCpiK862tDhksEvJMREA/edit"]], links:[], pick:"Choose ONE activity.", required:false},
+       ["Rank the reforms","https://docs.google.com/document/d/1stGMm7OYYWQqZeNO8dZDzigUCpiK862tDhksEvJMREA/edit"]], links:[], pick:"Choose ONE activity.",
+  alts:[["Beet field work (photos)","https://docs.google.com/document/d/1M0ICoc0stUG_9DorBe71oPUZeB_C3T9A6RtagZNrfkw/edit"],
+        ["Two sides, one law (organizer)","https://docs.google.com/document/d/1qzzdTVFgf3YJ__TcCmyaxtcLQ80uBWT3vE1_A1Y-J4g/edit"],
+        ["Reform poster (draw)","https://docs.google.com/document/d/1AO9mZ8OEsIa8Lv22SSxQtFc7WuP61n_UWqcIsTXr79M/edit"]],
+  required:false},
 {unit:4, std:"4.1", title:"Cold War Utah",
  about:"Weigh how the Cold War affected Utah.",
  docs:[], links:[], required:false},
