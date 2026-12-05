@@ -19,7 +19,7 @@ const ACTIVITIES = [
  docs:[["Equal voting rights","https://docs.google.com/document/d/10UoqMAumbc98sd9BteEl9y-oq5BdOTC8OaMD7u4iL5g/edit"],
        ["People make laws","https://docs.google.com/document/d/1o6u4gq1TX4YVoF-2Coe-dHosvgFBTCIirxl7Jm8EQn4/edit"],
        ["Water and forests","https://docs.google.com/document/d/1ykMM2S_JivyOE7do8V8UwmxifjLU-e_1ZsbbwVm_PXI/edit"]], links:[], pick:"Choose ONE story.",
-  alts:[["Utah women win votes (watch)","https://docs.google.com/document/d/12ZqpEDfBHlA-vl1pMVvrFq-JTGCGrffreEfejB8FdJI/edit"],
+  alts:[["Utah women win votes (watch)","https://docs.google.com/document/d/1hJoJXt5SDddlT4Kc41tmzNLw-Q3lkuLNmbjfQZBZ9sE/edit"],
         ["Initiative or referendum (organizer)","https://docs.google.com/document/d/1YkzcZh26c01PPxGTA5PHjcQ4sKpm70iUxpMiclvDCmU/edit"],
         ["Hurricane canal (maps)","https://docs.google.com/document/d/19MB8TsfW-X5s1RrySOYxQMvG-Nqg8hZoHos1bU1DRXw/edit"]],
   required:false},
