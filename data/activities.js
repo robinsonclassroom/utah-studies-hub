@@ -3,6 +3,7 @@ title: 3-5 words.   about: one short sentence (shows on hover).
 docs:  ["Button label","normal Google Docs link"]  -> becomes force-copy automatically.
 links: ["Button label","video or website link"]    -> opens normally.
 pick:  optional instruction such as "Choose ONE story."
+core:  ["Button label","Google Docs link"]  -> main packet, shown above the choices.
 alts:  ["Short name (format)","Google Docs link"]  -> alternate activities, shown in their own section.
 required: true turns the card yellow with a REQUIRED label.
 No docs and no links = "Coming soon".
@@ -14,7 +15,14 @@ const ACTIVITIES = [
  docs:[["Activity packet","https://docs.google.com/document/d/1-fvGZqKDdZSZsu78TD91lIGwXdbXOjP6HcCcCyNRHQc/edit"]], links:[], required:false},
 {unit:3, std:"3.1", title:"Utah's Own Constitution",
  about:"Compare features of Utah's constitution and decide what makes it distinctive.",
- docs:[["Activity packet","https://docs.google.com/document/d/16KMZquTUiSxL0PMEBNP-QZhcDvJIGY7Gj9_HPeVpT-8/edit"]], links:[], required:false},
+ core:[["Activity packet","https://docs.google.com/document/d/16KMZquTUiSxL0PMEBNP-QZhcDvJIGY7Gj9_HPeVpT-8/edit"]],
+ docs:[["Equal voting rights","https://docs.google.com/document/d/10UoqMAumbc98sd9BteEl9y-oq5BdOTC8OaMD7u4iL5g/edit"],
+       ["People make laws","https://docs.google.com/document/d/1o6u4gq1TX4YVoF-2Coe-dHosvgFBTCIirxl7Jm8EQn4/edit"],
+       ["Water and forests","https://docs.google.com/document/d/1ykMM2S_JivyOE7do8V8UwmxifjLU-e_1ZsbbwVm_PXI/edit"]], links:[], pick:"Choose ONE story.",
+  alts:[["Utah women win votes (watch)","https://docs.google.com/document/d/12ZqpEDfBHlA-vl1pMVvrFq-JTGCGrffreEfejB8FdJI/edit"],
+        ["Initiative or referendum (organizer)","https://docs.google.com/document/d/1YkzcZh26c01PPxGTA5PHjcQ4sKpm70iUxpMiclvDCmU/edit"],
+        ["Hurricane canal (maps)","https://docs.google.com/document/d/19MB8TsfW-X5s1RrySOYxQMvG-Nqg8hZoHos1bU1DRXw/edit"]],
+  required:false},
 {unit:3, std:"3.2", title:"One Utahn, World Event",
  about:"See how a national or global event touched one Utah life.",
  docs:[["WWI ambulance driver","https://docs.google.com/document/d/15tDf_qZkcFAKxwAXXNnlNjQSonmkAvBiTdoMRQRyjAs/edit"],

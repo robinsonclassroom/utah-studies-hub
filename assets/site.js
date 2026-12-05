@@ -16,7 +16,7 @@ function card(a){
   const c=link("activity.html?id="+slug(a),"","card");
   if(a.required){c.classList.add("req"); c.append(el("span","REQUIRED","badge"));}
   c.append(el("h3",a.title), el("div",a.about,"more"));
-  if(!a.docs.length && !a.links.length) c.append(el("div","Coming soon","tag"));
+  if(!a.docs.length && !a.links.length && !a.core) c.append(el("div","Coming soon","tag"));
   return c;
 }
 function button(label,url){const b=link(url,label,"btn"); b.target="_blank"; b.rel="noopener"; return b;}
@@ -39,6 +39,10 @@ if(kind==="home"){
   main.append(link("unit.html?u="+a.unit,"← Back to Unit "+a.unit), el("h2",a.title));
   if(a.required) main.append(el("span","REQUIRED","badge"));
   main.append(el("p",a.about), el("div","Standard "+a.std,"tag"));
+  if(a.core){
+    main.append(el("h3","Activity packet"));
+    for (const [label,url] of a.core) main.append(button("Make my copy: "+label,forceCopy(url)));
+  }
   if(a.alts) main.append(el("h3","Readings"));
   if(a.pick){const p=el("p"); p.append(el("strong",a.pick)); main.append(p);}
   for (const [label,url] of a.links) main.append(button(label,url));
