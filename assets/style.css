@@ -25,3 +25,20 @@ nav a[aria-current]{background:var(--gold);color:#1d211e;font-weight:700}
 .kind{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
 .rule{background:var(--card);border-left:6px solid var(--gold);border-radius:6px;padding:12px 16px;margin:12px 0}.rule ul{margin:6px 0 10px;padding-left:20px}
 .key{display:flex;flex-wrap:wrap;gap:6px}.chip{color:#fff;border-radius:4px;padding:3px 8px;font-size:.8rem;font-weight:700}
+
+.intro{font-size:1rem;line-height:1.45;font-style:italic;background:#e2efe6;border-left:4px solid var(--gold);border-radius:6px;padding:10px 14px;margin:8px 0}
+.qbox{background:#e7f0fa;border:1px solid #2b5f9e;border-radius:6px;padding:10px 14px;margin:8px 0}.qbox .qs{margin:4px 0}.qbox .src{margin:4px 0 0}
+.qs{padding-left:20px}.src{font-size:.8rem;color:var(--mute)}
+h3.section{margin:14px 0 8px;color:var(--g);border-bottom:3px solid var(--gold);padding-bottom:4px}
+body[data-page=unit] main{padding:8px 10px 20px;max-width:1100px}
+body[data-page=unit] h2{margin:8px 0;border-left-width:4px}
+body[data-page=unit] .rule{border-left-width:4px;margin:8px 0}
+.intro,body[data-page=unit] .rule{border-top:1px solid var(--gold);border-right:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.btn .ttl{text-decoration:underline}.kind{font-weight:800}.page h3 .chip{margin-right:0;vertical-align:middle}
+body[data-page=activity] .page{max-width:1100px}body[data-page=activity] main{padding:8px 10px 20px;max-width:1100px}
+body[data-page=activity] h2{margin:8px 0;border-left-width:4px}body[data-page=activity] .rule{border-left-width:4px;border-top:1px solid var(--gold);border-right:1px solid var(--gold);border-bottom:1px solid var(--gold);margin:8px 0}
+.rule ul ul{margin:4px 0 0}.rule li{margin:2px 0}.sub{margin:-4px 0 10px;font-size:.9rem;color:var(--mute)}
+.skillbar{position:relative;display:flex;height:44px;border-radius:6px;overflow:hidden;margin:22px 0 6px}.skillbar span{flex:1}.skillbar strong{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.05rem;letter-spacing:.04em;text-shadow:0 1px 3px #000a}
+.chip.skills{background:linear-gradient(90deg,#6d28d9 0 25%,#15803d 25% 50%,#c2410c 50% 75%,#be185d 75% 100%);text-shadow:0 1px 2px #0009}
+.btn.back{display:inline-block;margin:6px 0 8px;font-weight:700}.page .btn.back{display:inline-block}
+.how .chip{display:inline-block;margin:1px 2px;vertical-align:baseline}
